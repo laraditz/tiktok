@@ -41,6 +41,7 @@ return [
             'external_orders' => '/order/202406/orders/{order_id}/external_orders',
             'add_external_orders' => 'POST /order/202406/orders/external_orders',
             'search_external_orders' => 'POST /order/202406/orders/external_order_search',
+            'ship_package' => 'POST /fulfillment/202309/packages/{package_id}/ship',
         ],
         'product' => [
             'get' => '/product/202309/products/{product_id}',
